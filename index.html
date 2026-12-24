@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="ru" class="soon">
+<!-- До запуска: class="soon". В день запуска: class="live" (кнопки установки, цены, документы). Перед этим проверьте move.apk, app.movecode.app и цены. -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MOVE: занятия под ваше тело</title>
+<meta name="description" content="Ментор Катя увидит, как вы двигаетесь, и подберёт занятия под ваше тело. Диагностика на 2 минуты бесплатно.">
+<link rel="canonical" href="https://movecode.app/">
+<link rel="icon" href="favicon.ico" sizes="32x32"><link rel="icon" type="image/png" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png">
+<meta name="theme-color" content="#fbfaf6">
+<meta property="og:type" content="website"><meta property="og:locale" content="ru_RU"><meta property="og:url" content="https://movecode.app/">
+<meta property="og:title" content="MOVE: занятия под ваше тело"><meta property="og:description" content="Ментор увидит, как вы двигаетесь, и подберёт занятия под ваше тело.">
+<meta property="og:image" content="https://movecode.app/img/share.jpg">
+<style>
+@font-face{font-family:Manrope;font-weight:400 700;src:url(img/manrope-cyrillic.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Manrope;font-weight:400 700;src:url(img/manrope-latin.woff2) format("woff2")}
+:root{--bg:oklch(.985 .006 85);--ink:oklch(.24 .012 260);--mute:oklch(.47 .015 260);--plate:oklch(.935 .016 80);--line:oklch(.88 .012 85);--gold:oklch(.58 .1 78);--gold-soft:oklch(.95 .035 88);--pad:clamp(20px,5vw,72px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.55 Manrope,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Georgia,serif;font-weight:400;text-wrap:balance;letter-spacing:-.015em}
+h1{font-size:clamp(2.5rem,5vw,4.4rem);line-height:1.05}
+h2{font-size:clamp(2rem,3.6vw,3.1rem);line-height:1.1}
+h3{font-size:1.45rem;line-height:1.25}
+p{text-wrap:pretty}
+a{color:inherit}
+img,video{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 28px;border-radius:99px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);font:600 1rem Manrope,sans-serif;text-decoration:none;white-space:nowrap;cursor:pointer;transition:background .2s,color .2s}
+.btn:hover{background:oklch(.34 .014 260)}
+.btn.line{background:none;color:var(--ink)}.btn.line:hover{background:var(--plate)}
+header{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:32px;padding:14px var(--pad);background:var(--bg);border-bottom:1px solid var(--line)}
+header img{height:30px}
+nav{display:flex;gap:28px;margin-left:auto}
+nav a{text-decoration:none;font-size:.97rem}nav a:hover{color:var(--gold)}
+header .btn{min-height:44px;padding:0 22px;font-size:.95rem}
+.hero{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);min-height:min(760px,calc(100vh - 74px))}
+.hero>div{align-self:center;padding:56px clamp(24px,5vw,80px) 56px var(--pad)}
+.hero p{margin-top:24px;max-width:33em;font-size:1.15rem;color:var(--mute)}
+.hero>img{width:100%;height:100%;min-height:0;object-fit:cover;object-position:50% 42%}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.hero .small{margin-top:20px;font-size:.95rem}
+section{padding:clamp(72px,9vw,128px) var(--pad)}
+.phone{width:min(300px,78vw);border:9px solid var(--ink);border-radius:44px;overflow:hidden;background:var(--bg)}
+.phone img{width:100%}
+.how{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(40px,7vw,110px);align-items:center}
+.how .phone{justify-self:center}
+ol.steps{list-style:none;padding:0;margin-top:40px}
+.steps li{display:grid;grid-template-columns:44px 1fr;gap:4px 18px;padding:26px 0;border-top:1px solid var(--line)}
+.steps li>span{grid-row:span 2;font:400 1.7rem/1.1 Georgia,serif;color:var(--gold)}
+.steps p{color:var(--mute);max-width:36em}
+.katya{background:var(--plate);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(40px,7vw,110px);align-items:center}
+.katya .phone{justify-self:center}
+.hello{display:flex;align-items:center;gap:16px;margin-bottom:28px}
+.hello img{width:84px;height:84px;border-radius:50%;background:var(--gold-soft)}
+.katya p.lead{margin-top:20px;font-size:1.12rem;max-width:34em}
+.asks{display:flex;flex-direction:column;align-items:flex-start;gap:10px;margin:30px 0}
+.asks li{list-style:none;padding:12px 18px;border-radius:18px 18px 18px 5px;background:var(--bg)}
+.note{font-size:.95rem;color:var(--mute);max-width:36em}
+.price{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(40px,6vw,100px);align-items:start}
+.price>div>p{margin-top:20px;color:var(--mute);max-width:30em}
+.price ul{margin:28px 0 0;padding:0;list-style:none}
+.price ul li{padding:13px 0;border-top:1px solid var(--line)}
+.plate{background:var(--plate);border-radius:24px;padding:clamp(20px,3vw,36px)}
+.price .plate .terms{margin:14px 0 0}
+.price .plate .terms li{display:flex;align-items:center;gap:14px;min-height:66px;padding:10px 0;font-size:1.05rem}
+.terms small{display:block;font-size:.88rem;color:var(--mute)}
+.terms b{margin-left:auto;font-weight:600;font-variant-numeric:tabular-nums}
+.plate .btn{width:100%;margin-top:20px}
+.price .plate p{margin:14px auto 0;text-align:center;font-size:.93rem}
+.get{border-top:1px solid var(--line)}
+.get .cols{display:grid;grid-template-columns:1fr 1fr auto;gap:clamp(32px,5vw,76px);margin-top:48px}
+.get ol{margin:22px 0 28px;padding-left:1.3em;display:grid;gap:12px}
+.get li::marker{color:var(--gold);font-weight:600}
+.qr{width:190px}.qr img{width:100%;}
+.qr p{margin-top:10px;font-size:.93rem;color:var(--mute)}
+.faq{padding-top:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:clamp(28px,6vw,100px)}
+details{border-top:1px solid var(--line)}details:last-child{border-bottom:1px solid var(--line)}
+summary{display:flex;justify-content:space-between;gap:20px;padding:20px 0;font-weight:600;font-size:1.08rem;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:400 1.6rem/1 Georgia,serif;color:var(--gold)}details[open] summary::after{content:"–"}
+details p{padding:0 44px 22px 0;color:var(--mute)}
+.end{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding:0;background:var(--ink);color:var(--bg)}
+.end>img{width:100%;height:100%;max-height:560px;object-fit:cover;object-position:50% 32%}
+.end>div{align-self:center;padding:64px var(--pad)}
+.end .btn{background:var(--bg);color:var(--ink);border-color:var(--bg)}.end .btn.line{background:none;color:var(--bg);border-color:oklch(.55 .01 260)}
+footer{display:flex;flex-wrap:wrap;gap:12px 32px;padding:32px var(--pad);font-size:.93rem;color:var(--mute)}
+footer span{margin-right:auto}
+@media(max-width:860px){
+ nav{display:none}header .btn{margin-left:auto}header img{height:25px}
+ .hero,.how,.katya,.price,.faq,.end{grid-template-columns:minmax(0,1fr)}
+ .hero>div{padding:40px var(--pad) 36px}.hero p{margin-top:18px;font-size:1.08rem}.hero>img{aspect-ratio:1/1.05;height:auto}
+ .acts{margin-top:28px}.acts .btn{width:100%}
+ .katya .phone{order:2}
+ .get .cols{grid-template-columns:minmax(0,1fr)}.get .btn{width:100%}.qr{display:none}
+ .end>img{aspect-ratio:1/1;height:auto}
+}
+.soon .live-only,.live .soon-only{display:none!important}
+.ios .for-ios{order:-1;background:var(--ink);color:var(--bg)}.ios .for-android{background:none;color:var(--ink)}
+.ios .end .for-ios{background:var(--bg);color:var(--ink)}.ios .end .for-android{color:var(--bg);border-color:oklch(.55 .01 260)}
+.ios #iphone{order:-1}
+.get .cols.soon-only{display:block;margin-top:20px}.get .soon-only p{color:var(--mute);max-width:34em;margin-bottom:28px;font-size:1.12rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <a href="#top" aria-label="MOVE, в начало"><img src="img/wordmark-on-light.svg" alt="MOVE"></a>
+  <nav aria-label="Разделы"><a href="#kak">Как работает</a><a href="#katya">Катя</a><a href="#cena">Цены</a><a href="#ustanovka">Установка</a></nav>
+  <a class="btn live-only" href="#ustanovka">Установить</a><a class="btn soon-only" href="mailto:kubzikatya@gmail.com?subject=MOVE">Написать нам</a>
+</header>
+<main id="top">
+  <div class="hero">
+    <div>
+      <h1>Ментор увидит, как вы двигаетесь</h1>
+      <p>За 2 минуты ваш ментор Катя посмотрит осанку и присед и подберёт первое занятие под ваше тело.</p>
+      <div class="acts live-only"><a class="btn for-android" href="move.apk" download>Скачать для Android</a><a class="btn line for-ios" href="#iphone">Установить на iPhone</a></div><div class="acts soon-only"><a class="btn" href="mailto:kubzikatya@gmail.com?subject=MOVE">Написать нам</a></div>
+      <p class="small live-only">Первая диагностика бесплатно, без регистрации.</p><p class="small soon-only">Скоро для Android и iPhone.</p>
+    </div>
+    <img src="img/hero-move-home.jpg" alt="Женщина идёт по комнате, телефон на штативе отмечает точки её движения">
+  </div>
+
+  <section class="how" id="kak">
+    <div>
+      <h2>От диагностики до программы</h2>
+      <ol class="steps">
+        <li><span>1</span><h3>Диагностика</h3><p>Поставьте телефон и встаньте перед камерой. Это займёт 2 минуты, видео не записывается.</p></li>
+        <li><span>2</span><h3>Первое занятие</h3><p>15 минут. Катя ведёт голосом, считает и подсказывает.</p></li>
+        <li><span>3</span><h3>Программа на 4 недели</h3><p>Вы проходите ещё несколько тестов, и Brain собирает программу под ваше тело и цель.</p></li>
+      </ol>
+    </div>
+    <div class="phone"><img src="img/today.jpg" alt="Экран «Сегодня» в приложении MOVE"></div>
+  </section>
+
+  <section class="katya" id="katya">
+    <div class="phone"><img src="img/chat.jpg" alt="Чат с Катей в приложении MOVE" loading="lazy"></div>
+    <div>
+      <div class="hello"><img src="img/katya.svg" alt=""><h3>Привет, я Катя</h3></div>
+      <h2>Спросите о своём движении</h2>
+      <p class="lead">Катя помнит вашу диагностику и объясняет простыми словами. Можно выбрать готовый вопрос или написать свой.</p>
+      <ul class="asks" style="padding:0"><li>Как мне беречь спину, если я весь день сижу?</li><li>Как правильно сделать «Мостик»?</li><li>Упражнение даётся тяжело, что изменить?</li></ul>
+      <p class="note">Катя — ИИ-помощник. Она не ставит диагноз и не заменяет специалиста.</p>
+    </div>
+  </section>
+
+  <section class="price" id="cena">
+    <div>
+      <h2>Сначала попробуйте, потом решайте</h2>
+      <p>Диагностика и первое занятие бесплатны. Подписка открывает программу, занятия с Катей и чат на весь срок.</p>
+      <ul class="live-only"><li>Разовая оплата, без автосписаний</li><li>СБП, SberPay или банковская карта</li><li>Оплата внутри приложения</li></ul>
+    </div>
+    <div class="plate">
+      <h3>Подписка</h3>
+      <p class="soon-only" style="margin:14px 0 0;text-align:left;color:var(--mute);font-size:1.05rem">Срок на выбор: 1, 3, 6 месяцев или год. Оплата разовая, без автосписаний. Цены появятся к запуску.</p>
+      <ul class="terms live-only">
+        <li><span>1 месяц</span><b>100 ₽</b></li>
+        <li><span>3 месяца<small>90 ₽ в месяц</small></span><b>270 ₽</b></li>
+        <li><span>6 месяцев<small>85 ₽ в месяц</small></span><b>510 ₽</b></li>
+        <li><span>1 год<small>75 ₽ в месяц</small></span><b>900 ₽</b></li>
+      </ul>
+      <a class="btn live-only" href="#ustanovka">Начать бесплатно</a>
+      <p class="live-only">Оплата в приложении: «Мой профиль», «Оформить подписку».</p>
+    </div>
+  </section>
+
+  <section class="get" id="ustanovka">
+    <h2 class="live-only">Установите MOVE</h2><h2 class="soon-only">Скоро на Android и iPhone</h2>
+    <div class="cols soon-only"><p>Приложение проходит последние проверки. Здесь появятся кнопки установки. Есть вопрос о MOVE? Напишите нам.</p><a class="btn" href="mailto:kubzikatya@gmail.com?subject=MOVE">Написать нам</a></div>
+    <div class="cols live-only">
+      <div id="android"><h3>Android</h3>
+        <ol><li>Нажмите «Скачать для Android».</li><li>Откройте файл. Если телефон спросит, разрешите установку из браузера.</li><li>Нажмите «Установить» и откройте MOVE.</li></ol>
+        <a class="btn for-android" href="move.apk" download>Скачать для Android</a></div>
+      <div id="iphone"><h3>iPhone</h3>
+        <ol><li>Откройте эту страницу в Safari и нажмите «Открыть MOVE».</li><li>Нажмите «Поделиться», квадрат со стрелкой вверх. Если его не видно, он в меню «•••».</li><li>Выберите «На экран „Домой“» и нажмите «Добавить».</li><li>Дальше открывайте MOVE с этой иконки.</li></ol>
+        <a class="btn line for-ios" href="https://app.movecode.app/">Открыть MOVE</a></div>
+      <div class="qr"><img src="img/qr.svg" alt="QR-код для телефона"><p>Вы за компьютером? Наведите камеру телефона.</p></div>
+    </div>
+  </section>
+
+  <section class="faq">
+    <h2>Частые вопросы</h2>
+    <div>
+      <details open><summary>Куда попадает моё видео?</summary><p>В короткой диагностике видео не записывается. Видео полных тестов хранится в вашем аккаунте, его можно удалить. Для разбора Brain получает отдельные кадры, только с вашего согласия.</p></details>
+      <details class="live-only"><summary>Почему Android предупреждает при установке?</summary><p>Так телефон встречает любое приложение не из магазина. Скачивайте MOVE только с этого сайта.</p></details>
+      <details><summary>Спишутся ли деньги снова?</summary><p>Нет. Вы платите один раз за выбранный срок и сами решаете, продлевать ли.</p></details>
+      <details><summary>MOVE заменяет врача?</summary><p>Нет. MOVE не ставит диагнозов и не лечит. При боли обратитесь к врачу.</p></details>
+    </div>
+  </section>
+
+  <section class="end">
+    <div><h2 class="live-only">Начните с двух минут перед камерой</h2><h2 class="soon-only">MOVE скоро выйдет</h2><div class="acts live-only"><a class="btn for-android" href="move.apk" download>Скачать для Android</a><a class="btn line for-ios" href="#iphone">Установить на iPhone</a></div><div class="acts soon-only"><a class="btn" href="mailto:kubzikatya@gmail.com?subject=MOVE">Написать нам</a></div></div>
+    <img src="img/hero-movement.jpg" alt="Женщина держит равновесие на одной ноге в светлом зале">
+  </section>
+</main>
+<footer><span>ИП Задорина Екатерина Игоревна, ИНН 710308564904, ОГРНИП 322710000050783</span><a class="live-only" href="https://app.movecode.app/terms">Оферта</a><a class="live-only" href="https://app.movecode.app/privacy">Политика данных</a><a href="mailto:kubzikatya@gmail.com?subject=MOVE">Написать нам</a></footer>
+<script>if(/iPhone|iPad|iPod/.test(navigator.userAgent))document.documentElement.classList.add("ios")</script>
+</body>
+</html>
