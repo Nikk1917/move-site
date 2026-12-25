@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ru" class="soon">
-<!-- До запуска: class="soon". В день запуска: class="live" (кнопки установки, цены, документы). Перед этим проверьте move.apk, app.movecode.app и цены. -->
+<!-- До запуска: class="soon" (сайт целиком, но кнопки скачивания и цены: «скоро»). В день запуска: class="live" (настоящие кнопки, цены, документы). Перед этим проверьте move.apk, app.movecode.app и цены. -->
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -72,7 +72,16 @@ ol.steps{list-style:none;padding:0;margin-top:40px}
 .get{border-top:1px solid var(--line)}
 .get .cols{display:grid;grid-template-columns:1fr 1fr auto;gap:clamp(32px,5vw,76px);margin-top:48px}
 .get ol{margin:22px 0 28px;padding-left:1.3em;display:grid;gap:12px}
-.get li::marker{color:var(--gold);font-weight:600}
+.get .intro{margin-top:20px;color:var(--mute);font-size:1.12rem;max-width:34em}
+.get ol{list-style:none;padding:0;counter-reset:s;gap:0}
+.get li{counter-increment:s;position:relative;padding:16px 0 16px 42px;border-top:1px solid var(--line);color:var(--mute)}
+.get li::before{content:counter(s);position:absolute;left:4px;top:13px;font:400 1.45rem/1.3 Georgia,serif;color:var(--gold)}
+.get li b{display:block;color:var(--ink);font-weight:600}
+.get li svg{width:21px;height:21px;margin-left:4px;vertical-align:-4px;fill:none;stroke:var(--gold);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.btn.off,.btn.off:hover{background:var(--plate);border-color:var(--plate);color:var(--mute);cursor:default}
+.btn i,.terms i{font-style:normal;font-weight:600;font-size:.85rem;color:oklch(.47 .09 75)}.terms i{margin-left:auto}
+#android,#iphone{display:flex;flex-direction:column;align-items:flex-start}.get ol{width:100%}.get .cols .btn{margin-top:auto}
+.get .help{margin-top:40px;color:var(--mute)}
 .qr{width:190px}.qr img{width:100%;}
 .qr p{margin-top:10px;font-size:.93rem;color:var(--mute)}
 .faq{padding-top:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:clamp(28px,6vw,100px)}
@@ -100,7 +109,6 @@ footer span{margin-right:auto}
 .ios .for-ios{order:-1;background:var(--ink);color:var(--bg)}.ios .for-android{background:none;color:var(--ink)}
 .ios .end .for-ios{background:var(--bg);color:var(--ink)}.ios .end .for-android{color:var(--bg);border-color:oklch(.55 .01 260)}
 .ios #iphone{order:-1}
-.get .cols.soon-only{display:block;margin-top:20px}.get .soon-only p{color:var(--mute);max-width:34em;margin-bottom:28px;font-size:1.12rem}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 </style>
 </head>
@@ -108,15 +116,15 @@ footer span{margin-right:auto}
 <header>
   <a href="#top" aria-label="MOVE, в начало"><img src="img/wordmark-on-light.svg" alt="MOVE"></a>
   <nav aria-label="Разделы"><a href="#kak">Как работает</a><a href="#katya">Катя</a><a href="#cena">Цены</a><a href="#ustanovka">Установка</a></nav>
-  <a class="btn live-only" href="#ustanovka">Установить</a><a class="btn soon-only" href="mailto:kubzikatya@gmail.com?subject=MOVE">Написать нам</a>
+  <a class="btn" href="#ustanovka">Установить</a>
 </header>
 <main id="top">
   <div class="hero">
     <div>
       <h1>Ментор увидит, как вы двигаетесь</h1>
       <p>За 2 минуты ваш ментор Катя посмотрит осанку и присед и подберёт первое занятие под ваше тело.</p>
-      <div class="acts live-only"><a class="btn for-android" href="move.apk" download>Скачать для Android</a><a class="btn line for-ios" href="#iphone">Установить на iPhone</a></div><div class="acts soon-only"><a class="btn" href="mailto:kubzikatya@gmail.com?subject=MOVE">Написать нам</a></div>
-      <p class="small live-only">Первая диагностика бесплатно, без регистрации.</p><p class="small soon-only">Скоро для Android и iPhone.</p>
+      <div class="acts"><a class="btn for-android" href="#android">Скачать для Android</a><a class="btn line for-ios" href="#iphone">Установить на iPhone</a></div>
+      <p class="small"><span class="soon-only">Приложение скоро выйдет. </span>Первая диагностика бесплатно, без регистрации.</p>
     </div>
     <img src="img/hero-move-home.jpg" alt="Женщина идёт по комнате, телефон на штативе отмечает точки её движения">
   </div>
@@ -148,48 +156,60 @@ footer span{margin-right:auto}
     <div>
       <h2>Сначала попробуйте, потом решайте</h2>
       <p>Диагностика и первое занятие бесплатны. Подписка открывает программу, занятия с Катей и чат на весь срок.</p>
-      <ul class="live-only"><li>Разовая оплата, без автосписаний</li><li>СБП, SberPay или банковская карта</li><li>Оплата внутри приложения</li></ul>
+      <ul><li>Разовая оплата, без автосписаний</li><li>СБП, SberPay или банковская карта</li><li>Оплата внутри приложения</li></ul>
     </div>
     <div class="plate">
       <h3>Подписка</h3>
-      <p class="soon-only" style="margin:14px 0 0;text-align:left;color:var(--mute);font-size:1.05rem">Срок на выбор: 1, 3, 6 месяцев или год. Оплата разовая, без автосписаний. Цены появятся к запуску.</p>
-      <ul class="terms live-only">
-        <li><span>1 месяц</span><b>100 ₽</b></li>
-        <li><span>3 месяца<small>90 ₽ в месяц</small></span><b>270 ₽</b></li>
-        <li><span>6 месяцев<small>85 ₽ в месяц</small></span><b>510 ₽</b></li>
-        <li><span>1 год<small>75 ₽ в месяц</small></span><b>900 ₽</b></li>
+      <ul class="terms">
+        <li><span>1 месяц</span><b class="live-only">100 ₽</b><i class="soon-only">скоро</i></li>
+        <li><span>3 месяца<small class="live-only">90 ₽ в месяц</small></span><b class="live-only">270 ₽</b><i class="soon-only">скоро</i></li>
+        <li><span>6 месяцев<small class="live-only">85 ₽ в месяц</small></span><b class="live-only">510 ₽</b><i class="soon-only">скоро</i></li>
+        <li><span>1 год<small class="live-only">75 ₽ в месяц</small></span><b class="live-only">900 ₽</b><i class="soon-only">скоро</i></li>
       </ul>
-      <a class="btn live-only" href="#ustanovka">Начать бесплатно</a>
-      <p class="live-only">Оплата в приложении: «Мой профиль», «Оформить подписку».</p>
+      <a class="btn" href="#ustanovka">Начать бесплатно</a>
+      <p><span class="soon-only">Цены появятся к запуску. </span>Оплата в приложении: «Мой профиль», «Оформить подписку».</p>
     </div>
   </section>
 
   <section class="get" id="ustanovka">
-    <h2 class="live-only">Установите MOVE</h2><h2 class="soon-only">Скоро на Android и iPhone</h2>
-    <div class="cols soon-only"><p>Приложение проходит последние проверки. Здесь появятся кнопки установки. Есть вопрос о MOVE? Напишите нам.</p><a class="btn" href="mailto:kubzikatya@gmail.com?subject=MOVE">Написать нам</a></div>
-    <div class="cols live-only">
+    <h2>Установите MOVE</h2>
+    <p class="intro"><span class="soon-only">Приложение проходит последние проверки, кнопки заработают в день запуска. </span>Установка занимает пару минут.</p>
+    <div class="cols">
       <div id="android"><h3>Android</h3>
-        <ol><li>Нажмите «Скачать для Android».</li><li>Откройте файл. Если телефон спросит, разрешите установку из браузера.</li><li>Нажмите «Установить» и откройте MOVE.</li></ol>
-        <a class="btn for-android" href="move.apk" download>Скачать для Android</a></div>
+        <ol>
+          <li><b>Скачайте приложение</b>Откройте эту страницу на телефоне и нажмите «Скачать для Android». Если браузер спросит, подтвердите загрузку.</li>
+          <li><b>Откройте файл</b>Нажмите на уведомление о загрузке или найдите move.apk в папке «Загрузки».</li>
+          <li><b>Разрешите установку</b>Телефон попросит разрешение для браузера. Нажмите «Настройки», включите его и вернитесь назад.</li>
+          <li><b>Нажмите «Установить»</b>Иконка MOVE появится среди приложений.</li>
+          <li><b>Откройте MOVE</b>Разрешите доступ к камере: она нужна для диагностики.</li>
+        </ol>
+        <a class="btn for-android live-only" href="move.apk" download>Скачать для Android</a><button class="btn off soon-only" type="button" disabled>Скачать для Android<i>скоро</i></button></div>
       <div id="iphone"><h3>iPhone</h3>
-        <ol><li>Откройте эту страницу в Safari и нажмите «Открыть MOVE».</li><li>Нажмите «Поделиться», квадрат со стрелкой вверх. Если его не видно, он в меню «•••».</li><li>Выберите «На экран „Домой“» и нажмите «Добавить».</li><li>Дальше открывайте MOVE с этой иконки.</li></ol>
-        <a class="btn line for-ios" href="https://app.movecode.app/">Открыть MOVE</a></div>
+        <ol>
+          <li><b>Откройте MOVE в Safari</b>Зайдите на эту страницу через Safari и нажмите «Открыть MOVE».</li>
+          <li><b>Нажмите «Поделиться» <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3.5M8 7l4-4 4 4M8 10.500H5.500v10h13v-10H16"/></svg></b>Квадрат со стрелкой вверх. Если его не видно, он в меню «•••».</li>
+          <li><b>Выберите «На экран „Домой“» <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8.500v7M8.500 12h7"/></svg></b>Прокрутите список вниз, если пункта не видно.</li>
+          <li><b>Нажмите «Добавить»</b>Иконка MOVE появится на экране телефона.</li>
+          <li><b>Откройте MOVE с иконки</b>Разрешите доступ к камере: она нужна для диагностики.</li>
+        </ol>
+        <a class="btn line for-ios live-only" href="https://app.movecode.app/">Открыть MOVE</a><button class="btn off soon-only" type="button" disabled>Открыть MOVE<i>скоро</i></button></div>
       <div class="qr"><img src="img/qr.svg" alt="QR-код для телефона"><p>Вы за компьютером? Наведите камеру телефона.</p></div>
     </div>
+    <p class="help">Не получается установить? <a href="mailto:kubzikatya@gmail.com?subject=MOVE">Напишите нам</a>, поможем.</p>
   </section>
 
   <section class="faq">
     <h2>Частые вопросы</h2>
     <div>
       <details open><summary>Куда попадает моё видео?</summary><p>В короткой диагностике видео не записывается. Видео полных тестов хранится в вашем аккаунте, его можно удалить. Для разбора Brain получает отдельные кадры, только с вашего согласия.</p></details>
-      <details class="live-only"><summary>Почему Android предупреждает при установке?</summary><p>Так телефон встречает любое приложение не из магазина. Скачивайте MOVE только с этого сайта.</p></details>
+      <details><summary>Почему Android предупреждает при установке?</summary><p>Так телефон встречает любое приложение не из магазина. Скачивайте MOVE только с этого сайта.</p></details>
       <details><summary>Спишутся ли деньги снова?</summary><p>Нет. Вы платите один раз за выбранный срок и сами решаете, продлевать ли.</p></details>
       <details><summary>MOVE заменяет врача?</summary><p>Нет. MOVE не ставит диагнозов и не лечит. При боли обратитесь к врачу.</p></details>
     </div>
   </section>
 
   <section class="end">
-    <div><h2 class="live-only">Начните с двух минут перед камерой</h2><h2 class="soon-only">MOVE скоро выйдет</h2><div class="acts live-only"><a class="btn for-android" href="move.apk" download>Скачать для Android</a><a class="btn line for-ios" href="#iphone">Установить на iPhone</a></div><div class="acts soon-only"><a class="btn" href="mailto:kubzikatya@gmail.com?subject=MOVE">Написать нам</a></div></div>
+    <div><h2>Начните с двух минут перед камерой</h2><div class="acts"><a class="btn for-android" href="#android">Скачать для Android</a><a class="btn line for-ios" href="#iphone">Установить на iPhone</a></div></div>
     <img src="img/hero-movement.jpg" alt="Женщина держит равновесие на одной ноге в светлом зале">
   </section>
 </main>
