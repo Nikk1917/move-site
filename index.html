@@ -54,6 +54,9 @@ ol.steps{list-style:none;padding:0;margin-top:40px}
 .how .phone{position:sticky;top:110px}@media(max-width:860px){.how .phone{position:static}}
 .sets{list-style:none;padding:0;margin-top:40px}.sets li{padding:22px 0;border-top:1px solid var(--line)}.sets p{color:var(--mute);max-width:36em;margin-top:4px}
 #profil{padding-bottom:0}
+.plans{padding-bottom:0}.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(20px,3vw,40px);margin-top:44px;align-items:start}
+.two>div{padding:clamp(26px,3vw,42px);border-radius:28px;border:1px solid var(--line)}.two>div.full{background:var(--plate);border-color:transparent}
+.two>div>p{color:var(--mute);margin-top:8px}.two ul{list-style:none;padding:0;margin:24px 0 0}.two li{padding:15px 0;border-top:1px solid var(--line);color:var(--mute)}.two li b{display:block;color:var(--ink);font-weight:600;margin-bottom:2px}
 .katya{background:var(--plate);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(40px,7vw,110px);align-items:center}
 .katya .phone{justify-self:center}
 .hello{display:flex;align-items:center;gap:16px;margin-bottom:28px}
@@ -102,7 +105,7 @@ footer{display:flex;flex-wrap:wrap;gap:12px 32px;padding:32px var(--pad);font-si
 footer span{margin-right:auto}
 @media(max-width:860px){
  nav{display:none}header .btn{margin-left:auto}header img{height:25px}
- .hero,.how,.katya,.price,.faq,.end{grid-template-columns:minmax(0,1fr)}
+ .hero,.how,.katya,.price,.faq,.end,.two{grid-template-columns:minmax(0,1fr)}
  .hero>div{padding:40px var(--pad) 36px}.hero p{margin-top:18px;font-size:1.08rem}.hero>img{aspect-ratio:1/1.05;height:auto}
  .acts{margin-top:28px}.acts .btn{width:100%}
  .katya .phone{order:2}
@@ -173,10 +176,37 @@ footer span{margin-right:auto}
     <div class="phone"><img width="750" height="1624" src="img/profile.jpg" alt="Экран «Мой профиль» в приложении MOVE" loading="lazy"></div>
   </section>
 
+  <section class="plans" id="plany">
+    <h2>Что бесплатно, а что в подписке</h2>
+    <div class="two">
+      <div>
+        <h3>Бесплатно</h3>
+        <p>Знакомство с методом, около 20 минут.</p>
+        <ul>
+          <li><b>Короткая диагностика</b>Осанка спереди, сбоку и сзади и пять приседаний. Две минуты перед камерой.</li>
+          <li><b>Что увидела Катя</b>Схема вашего тела и выводы простыми словами.</li>
+          <li><b>Одна короткая тренировка</b>Около 15 минут. Собрана по вашей диагностике, Катя ведёт голосом.</li>
+        </ul>
+      </div>
+      <div class="full">
+        <h3>В подписке</h3>
+        <p>Полный разбор и постоянная работа с телом.</p>
+        <ul>
+          <li><b>Полная диагностика</b>9 тестов движения: стойка, ходьба, присед, равновесие и другие. И паспорт стопы по фото.</li>
+          <li><b>Подробное заключение</b>Что видно, почему так может быть и что проверить ещё.</li>
+          <li><b>Программа под вас</b>Блоки по 4 недели под ваше тело, цель и условия. Каждый следующий строится по новой диагностике.</li>
+          <li><b>Занятия с Катей</b>Она ведёт голосом, считает повторы и подсказывает.</li>
+          <li><b>Разбор вашего видео</b>Тренировка, бег, танец или теннис.</li>
+          <li><b>Прогресс и чат</b>Повторные замеры показывают, что изменилось. На вопросы Катя отвечает в чате.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
   <section class="price" id="cena">
     <div>
       <h2>Сначала попробуйте, потом решайте</h2>
-      <p>Диагностика и первое занятие бесплатны. Подписка открывает все программы, занятия с Катей и чат на весь срок.</p>
+      <p>Короткая диагностика и первое занятие бесплатны. Подписка открывает полную диагностику, программы, занятия с Катей и чат на весь срок.</p>
       <ul><li>Разовая оплата, без автосписаний</li><li>СБП, SberPay или банковская карта</li><li>Оплата внутри приложения</li></ul>
     </div>
     <div class="plate">
