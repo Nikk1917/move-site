@@ -25,7 +25,7 @@ h2{font-size:clamp(2rem,3.6vw,3.1rem);line-height:1.1}
 h3{font-size:1.45rem;line-height:1.25}
 p{text-wrap:pretty}
 a{color:inherit}
-img,video{display:block;max-width:100%}
+img,video{display:block;max-width:100%;height:auto}
 :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 28px;border-radius:99px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);font:600 1rem Manrope,sans-serif;text-decoration:none;white-space:nowrap;cursor:pointer;transition:background .2s,color .2s}
 .btn:hover{background:oklch(.34 .014 260)}
@@ -117,8 +117,8 @@ footer span{margin-right:auto}
 <body>
 <header>
   <a href="#top" aria-label="MOVE, в начало"><img src="img/wordmark-on-light.svg" alt="MOVE"></a>
-  <nav aria-label="Разделы"><a href="#kak">Как работает</a><a href="#katya">Катя</a><a href="#cena">Цены</a><a href="#ustanovka">Установка</a></nav>
-  <a class="btn" href="#ustanovka">Установить</a>
+  <nav aria-label="Разделы"><a href="#kak">Как работает</a><a href="#katya">Катя</a><a href="#cena">Цены</a></nav>
+  <a class="btn" href="#ustanovka">Установка</a>
 </header>
 <main id="top">
   <div class="hero">
@@ -128,7 +128,7 @@ footer span{margin-right:auto}
       <div class="acts"><a class="btn for-android" href="#android">Скачать для Android</a><a class="btn line for-ios" href="#iphone">Установить на iPhone</a></div>
       <p class="small"><span class="soon-only">Приложение скоро выйдет. </span>Первая диагностика бесплатно, без регистрации.</p>
     </div>
-    <img src="img/hero-move-home.jpg" alt="Женщина идёт по комнате, телефон на штативе отмечает точки её движения">
+    <img width="1024" height="1280" src="img/hero-move-home.jpg" alt="Женщина идёт по комнате, телефон на штативе отмечает точки её движения">
   </div>
 
   <section class="how" id="kak">
@@ -143,11 +143,11 @@ footer span{margin-right:auto}
         <li><span>5</span><h3>Следующая программа</h3><p>Brain собирает новые 4 недели с учётом ваших результатов. И так дальше: можно заниматься год, два и дольше.</p></li>
       </ol>
     </div>
-    <div class="phone"><img src="img/today.jpg" alt="Экран «Сегодня» в приложении MOVE"></div>
+    <div class="phone"><img width="750" height="1624" src="img/today.jpg" alt="Экран «Сегодня» в приложении MOVE"></div>
   </section>
 
   <section class="katya" id="katya">
-    <div class="phone"><img src="img/chat.jpg" alt="Чат с Катей в приложении MOVE" loading="lazy"></div>
+    <div class="phone"><img width="406" height="826" src="img/chat.jpg" alt="Чат с Катей в приложении MOVE" loading="lazy"></div>
     <div>
       <div class="hello"><img src="img/katya.svg" alt=""><h3>Привет, я Катя</h3></div>
       <h2>Спросите о своём движении</h2>
@@ -216,7 +216,7 @@ footer span{margin-right:auto}
 
   <section class="end">
     <div><h2>Начните с двух минут перед камерой</h2><div class="acts"><a class="btn for-android" href="#android">Скачать для Android</a><a class="btn line for-ios" href="#iphone">Установить на iPhone</a></div></div>
-    <img src="img/hero-movement.jpg" alt="Женщина держит равновесие на одной ноге в светлом зале">
+    <img width="1024" height="1408" src="img/hero-movement.jpg" alt="Женщина держит равновесие на одной ноге в светлом зале">
   </section>
 </main>
 <footer><span>ИП Задорина Екатерина Игоревна, ИНН 710308564904, ОГРНИП 322710000050783</span><a class="live-only" href="https://app.movecode.app/terms">Оферта</a><a class="live-only" href="https://app.movecode.app/privacy">Политика данных</a><a href="mailto:kubzikatya@gmail.com?subject=MOVE">Написать нам</a></footer>
