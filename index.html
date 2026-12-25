@@ -44,12 +44,14 @@ header .btn{min-height:44px;padding:0 22px;font-size:.95rem}
 section{padding:clamp(72px,9vw,128px) var(--pad)}
 .phone{width:min(300px,78vw);border:9px solid var(--ink);border-radius:44px;overflow:hidden;background:var(--bg)}
 .phone img{width:100%}
-.how{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(40px,7vw,110px);align-items:center}
+.how{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(40px,7vw,110px);align-items:start}
 .how .phone{justify-self:center}
 ol.steps{list-style:none;padding:0;margin-top:40px}
 .steps li{display:grid;grid-template-columns:44px 1fr;gap:4px 18px;padding:26px 0;border-top:1px solid var(--line)}
 .steps li>span{grid-row:span 2;font:400 1.7rem/1.1 Georgia,serif;color:var(--gold)}
 .steps p{color:var(--mute);max-width:36em}
+.how .lead{margin-top:22px;font-size:1.12rem;color:var(--mute);max-width:34em}
+.how .phone{position:sticky;top:110px}@media(max-width:860px){.how .phone{position:static}}
 .katya{background:var(--plate);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(40px,7vw,110px);align-items:center}
 .katya .phone{justify-self:center}
 .hello{display:flex;align-items:center;gap:16px;margin-bottom:28px}
@@ -131,11 +133,14 @@ footer span{margin-right:auto}
 
   <section class="how" id="kak">
     <div>
-      <h2>От диагностики до программы</h2>
+      <h2>Программа растёт вместе с вами</h2>
+      <p class="lead">MOVE рассчитан не на один месяц. Каждые 4 недели Катя снова смотрит, как вы двигаетесь, и вы получаете следующую программу.</p>
       <ol class="steps">
         <li><span>1</span><h3>Диагностика</h3><p>Поставьте телефон и встаньте перед камерой. Это займёт 2 минуты, видео не записывается.</p></li>
         <li><span>2</span><h3>Первое занятие</h3><p>15 минут. Катя ведёт голосом, считает и подсказывает.</p></li>
-        <li><span>3</span><h3>Программа на 4 недели</h3><p>Вы проходите ещё несколько тестов, и Brain собирает программу под ваше тело и цель.</p></li>
+        <li><span>3</span><h3>Первая программа, 4 недели</h3><p>Вы проходите ещё несколько тестов, и Brain собирает программу под ваше тело и цель. Недели идут от простого к сложному.</p></li>
+        <li><span>4</span><h3>Повторная диагностика</h3><p>Вы повторяете те же тесты и видите, что изменилось: было и стало.</p></li>
+        <li><span>5</span><h3>Следующая программа</h3><p>Brain собирает новые 4 недели с учётом ваших результатов. И так дальше: можно заниматься год, два и дольше.</p></li>
       </ol>
     </div>
     <div class="phone"><img src="img/today.jpg" alt="Экран «Сегодня» в приложении MOVE"></div>
@@ -155,7 +160,7 @@ footer span{margin-right:auto}
   <section class="price" id="cena">
     <div>
       <h2>Сначала попробуйте, потом решайте</h2>
-      <p>Диагностика и первое занятие бесплатны. Подписка открывает программу, занятия с Катей и чат на весь срок.</p>
+      <p>Диагностика и первое занятие бесплатны. Подписка открывает все программы, занятия с Катей и чат на весь срок.</p>
       <ul><li>Разовая оплата, без автосписаний</li><li>СБП, SberPay или банковская карта</li><li>Оплата внутри приложения</li></ul>
     </div>
     <div class="plate">
@@ -203,6 +208,7 @@ footer span{margin-right:auto}
     <div>
       <details open><summary>Куда попадает моё видео?</summary><p>В короткой диагностике видео не записывается. Видео полных тестов хранится в вашем аккаунте, его можно удалить. Для разбора Brain получает отдельные кадры, только с вашего согласия.</p></details>
       <details><summary>Почему Android предупреждает при установке?</summary><p>Так телефон встречает любое приложение не из магазина. Скачивайте MOVE только с этого сайта.</p></details>
+      <details><summary>Что будет после первых 4 недель?</summary><p>Вы повторите диагностику, сравните результаты и получите следующую программу. Так можно продолжать, пока действует подписка.</p></details>
       <details><summary>Спишутся ли деньги снова?</summary><p>Нет. Вы платите один раз за выбранный срок и сами решаете, продлевать ли.</p></details>
       <details><summary>MOVE заменяет врача?</summary><p>Нет. MOVE не ставит диагнозов и не лечит. При боли обратитесь к врачу.</p></details>
     </div>
