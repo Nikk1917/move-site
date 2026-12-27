@@ -250,7 +250,7 @@ footer span{margin-right:auto}
           <li><b>Нажмите «Добавить»</b>Иконка MOVE появится на экране телефона.</li>
           <li><b>Откройте MOVE с иконки</b>Разрешите доступ к камере: она нужна для диагностики.</li>
         </ol>
-        <a class="btn line for-ios live-only" href="https://app.movecode.app/">Открыть MOVE</a><a class="btn line for-ios tester-only" id="get-iphone" href="https://move-rustore.lovable.app/">Открыть MOVE</a><button class="btn off soon-only not-tester" type="button" disabled>Открыть MOVE<i>скоро</i></button></div>
+        <a class="btn line for-ios live-only" href="https://app.movecode.app/">Открыть MOVE</a><a class="btn line for-ios tester-only" id="get-iphone" href="https://app.movecode.app/">Открыть MOVE</a><button class="btn off soon-only not-tester" type="button" disabled>Открыть MOVE<i>скоро</i></button></div>
       <div class="qr"><img src="img/qr.svg" alt="QR-код для телефона"><p>Вы за компьютером? Наведите камеру телефона.</p></div>
     </div>
     <p class="help">Не получается установить? <a href="mailto:kubzikatya@gmail.com?subject=MOVE">Напишите нам</a>, поможем.</p>
@@ -276,7 +276,7 @@ footer span{margin-right:auto}
 <script>if(/iPhone|iPad|iPod/.test(navigator.userAgent))document.documentElement.classList.add("ios")
 // Тест-группа: код проверяет сервер приложения, он же не пустит в приложение без кода.
 ;(function(){
-  var api="https://move-rustore.lovable.app/api/tester",app="https://move-rustore.lovable.app/",root=document.documentElement,input=document.getElementById("kod-in"),say=document.getElementById("kod-say"),code=""
+  var api="https://app.movecode.app/api/tester",app="https://app.movecode.app/",root=document.documentElement,input=document.getElementById("kod-in"),say=document.getElementById("kod-say"),code=""
   function clean(s){return String(s||"").toUpperCase().replace(/[^A-Z0-9]/g,"")}
   function show(c){return c.slice(0,4)+"-"+c.slice(4)}
   function ask(body){return fetch(api,{method:"POST",keepalive:true,headers:{"content-type":"application/json"},body:JSON.stringify(body)}).then(function(r){if(r.status>=500)throw 0;return r.json()})}
@@ -286,10 +286,10 @@ footer span{margin-right:auto}
     ask({action:"check",code:c}).then(function(r){
       if(!r.ok){say.textContent="Такой код не подошёл. Проверьте его или попросите новый.";return}
       code=c;input.value=show(c);document.getElementById("get-iphone").href=app+"?kod="+show(c)
-      say.innerHTML="Код принят. Установите приложение по шагам ниже. Если оно спросит код, введите <b>"+show(c)+"</b>. В России пока нужен включённый VPN."
+      say.innerHTML="Код принят. Установите приложение по шагам ниже. Если оно спросит код, введите <b>"+show(c)+"</b>."
       root.classList.add("tester")
       if(scroll)document.getElementById("ustanovka").scrollIntoView()
-    }).catch(function(){say.textContent="Не получилось проверить код. Проверьте интернет, в России включите VPN и попробуйте ещё раз."})
+    }).catch(function(){say.textContent="Не получилось проверить код. Проверьте интернет и попробуйте ещё раз."})
   }
   document.getElementById("kod").addEventListener("submit",function(e){e.preventDefault();check(input.value)})
   document.getElementById("get-android").addEventListener("click",function(){ask({action:"download",code:code,phone:"android"}).catch(function(){})})
