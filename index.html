@@ -290,6 +290,8 @@ if(navigator.standalone)document.documentElement.classList.add("icon")
     var c=clean(raw);root.classList.remove("tester");say.textContent="Проверяем…"
     if(c.length!==8){say.textContent="В коде 8 букв и цифр. Проверьте и попробуйте ещё раз.";return}
     ask({action:"check",code:c}).then(function(r){
+      // На iPhone приложение само показывает, как поставить иконку: лишняя страница не нужна.
+      if(r.ok&&root.classList.contains("ios")&&!navigator.standalone){ask({action:"download",code:c,phone:"iphone"}).catch(function(){});location.replace(app+"?kod="+show(c));return}
       if(!r.ok){say.textContent="Такой код не подошёл. Проверьте его или попросите новый.";return}
       code=c;input.value=show(c);document.getElementById("get-iphone").href=app+"?kod="+show(c)
       say.innerHTML="Код принят. Установите приложение по шагам ниже. Если оно спросит код, введите <b>"+show(c)+"</b>."
