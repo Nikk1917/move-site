@@ -8,6 +8,7 @@
 <meta name="description" content="Ментор Катя увидит, как вы двигаетесь, и подберёт занятия под ваше тело. Диагностика на 2 минуты бесплатно.">
 <link rel="canonical" href="https://movecode.app/">
 <link rel="icon" href="favicon.ico" sizes="32x32"><link rel="icon" type="image/png" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-title" content="Сайт MOVE">
 <meta name="theme-color" content="#fbfaf6">
 <meta property="og:type" content="website"><meta property="og:locale" content="ru_RU"><meta property="og:url" content="https://movecode.app/">
 <meta property="og:title" content="MOVE: занятия под ваше тело"><meta property="og:description" content="Ментор увидит, как вы двигаетесь, и подберёт занятия под ваше тело.">
@@ -119,11 +120,13 @@ footer span{margin-right:auto}
 .kod input::placeholder{color:var(--mute);opacity:.55}.kod p{margin-top:12px;color:var(--mute)}.kod p:empty{display:none}.kod b{color:var(--ink);letter-spacing:.06em}.get .kod .btn{margin:0;width:auto}
 .ios .for-ios{order:-1;background:var(--ink);color:var(--bg)}.ios .for-android{background:none;color:var(--ink)}
 .ios .end .for-ios{background:var(--bg);color:var(--ink)}.ios .end .for-android{color:var(--bg);border-color:oklch(.55 .01 260)}
-.ios #iphone{order:-1}
+.ios #iphone{order:-1}#android li .btn,#iphone li .btn{margin-top:16px}
+.wrong{display:none}.icon .wrong{display:block;padding:20px 24px;background:var(--plate)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 </style>
 </head>
 <body>
+<p class="wrong"><b>Эта иконка открывает сайт, а не приложение.</b> Удалите её, откройте movecode.app в Safari и нажмите «Открыть MOVE».</p>
 <header>
   <a href="#top" aria-label="MOVE, в начало"><img src="img/wordmark-on-light.svg" alt="MOVE"></a>
   <nav aria-label="Разделы"><a href="#kak">Как работает</a><a href="#katya">Катя</a><a href="#cena">Цены</a></nav>
@@ -230,27 +233,28 @@ footer span{margin-right:auto}
     <h2>Установите MOVE</h2>
     <p class="intro"><span class="soon-only not-tester">Приложение проходит последние проверки, кнопки заработают в день запуска. </span>Установка занимает пару минут.</p>
     <div class="kod"><form id="kod"><label for="kod-in">Вы в тест-группе? Введите код из приглашения</label>
-      <div><input id="kod-in" name="kod" maxlength="12" placeholder="ABCD-2345" autocomplete="off" autocapitalize="characters" spellcheck="false" required><button class="btn" type="submit">Открыть</button></div></form>
+      <div><input id="kod-in" name="kod" maxlength="12" placeholder="ABCD-2345" autocomplete="off" autocapitalize="characters" spellcheck="false" required><button class="btn" type="submit">Проверить</button></div></form>
       <p id="kod-say" role="status"></p></div>
     <div class="cols">
       <div id="android"><h3>Android</h3>
         <ol>
-          <li><b>Скачайте приложение</b>Откройте эту страницу на телефоне и нажмите «Скачать для Android». Если браузер спросит, подтвердите загрузку.</li>
+          <li><b>Скачайте приложение</b>Откройте эту страницу на телефоне и нажмите «Скачать для Android». Если телефон предложит сохранить файл, согласитесь.
+            <a class="btn for-android live-only" href="move.apk" download>Скачать для Android</a><a class="btn for-android tester-only" id="get-android" href="app/MOVE.apk" download="MOVE.apk">Скачать для Android</a><button class="btn off soon-only not-tester" type="button" disabled>Скачать для Android<i>скоро</i></button></li>
           <li><b>Откройте файл</b>Нажмите на уведомление о загрузке или найдите MOVE.apk в папке «Загрузки».</li>
           <li><b>Разрешите установку</b>Телефон попросит разрешение для браузера. Нажмите «Настройки», включите его и вернитесь назад.</li>
           <li><b>Нажмите «Установить»</b>Иконка MOVE появится среди приложений.</li>
           <li><b>Откройте MOVE</b>Разрешите доступ к камере: она нужна для диагностики.</li>
-        </ol>
-        <a class="btn for-android live-only" href="move.apk" download>Скачать для Android</a><a class="btn for-android tester-only" id="get-android" href="app/MOVE.apk" download="MOVE.apk">Скачать для Android</a><button class="btn off soon-only not-tester" type="button" disabled>Скачать для Android<i>скоро</i></button></div>
+        </ol></div>
       <div id="iphone"><h3>iPhone</h3>
         <ol>
-          <li><b>Откройте MOVE в Safari</b>Зайдите на эту страницу через Safari и нажмите «Открыть MOVE».</li>
+          <li><b>Откройте эту страницу в Safari</b>В других браузерах иконка может не получиться.</li>
+          <li><b>Нажмите «Открыть MOVE»</b>Откроется само приложение, его адрес app.movecode.app. Следующие шаги делайте уже там, а не на этой странице.
+            <a class="btn line for-ios live-only" href="https://app.movecode.app/">Открыть MOVE</a><a class="btn line for-ios tester-only" id="get-iphone" href="https://app.movecode.app/">Открыть MOVE</a><button class="btn off soon-only not-tester" type="button" disabled>Открыть MOVE<i>скоро</i></button></li>
           <li><b>Нажмите «Поделиться» <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3.5M8 7l4-4 4 4M8 10.500H5.500v10h13v-10H16"/></svg></b>Квадрат со стрелкой вверх. Если его не видно, он в меню «•••».</li>
           <li><b>Выберите «На экран „Домой“» <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8.500v7M8.500 12h7"/></svg></b>Прокрутите список вниз, если пункта не видно.</li>
-          <li><b>Нажмите «Добавить»</b>Иконка MOVE появится на экране телефона.</li>
+          <li><b>Нажмите «Добавить»</b>Иконка MOVE появится на экране телефона. Если она называется «Сайт MOVE», удалите её и вернитесь к шагу 2.</li>
           <li><b>Откройте MOVE с иконки</b>Разрешите доступ к камере: она нужна для диагностики.</li>
-        </ol>
-        <a class="btn line for-ios live-only" href="https://app.movecode.app/">Открыть MOVE</a><a class="btn line for-ios tester-only" id="get-iphone" href="https://app.movecode.app/">Открыть MOVE</a><button class="btn off soon-only not-tester" type="button" disabled>Открыть MOVE<i>скоро</i></button></div>
+        </ol></div>
       <div class="qr"><img src="img/qr.svg" alt="QR-код для телефона"><p>Вы за компьютером? Наведите камеру телефона.</p></div>
     </div>
     <p class="help">Не получается установить? <a href="mailto:kubzikatya@gmail.com?subject=MOVE">Напишите нам</a>, поможем.</p>
@@ -274,6 +278,8 @@ footer span{margin-right:auto}
 </main>
 <footer><span>ИП Задорина Екатерина Игоревна, ИНН 710308564904, ОГРНИП 322710000050783</span><a class="live-only" href="https://app.movecode.app/terms">Оферта</a><a class="live-only" href="https://app.movecode.app/privacy">Политика данных</a><a href="mailto:kubzikatya@gmail.com?subject=MOVE">Написать нам</a></footer>
 <script>if(/iPhone|iPad|iPod/.test(navigator.userAgent))document.documentElement.classList.add("ios")
+// Иконка, сделанная с сайта, а не из приложения.
+if(navigator.standalone)document.documentElement.classList.add("icon")
 // Тест-группа: код проверяет сервер приложения, он же не пустит в приложение без кода.
 ;(function(){
   var api="https://app.movecode.app/api/tester",app="https://app.movecode.app/",root=document.documentElement,input=document.getElementById("kod-in"),say=document.getElementById("kod-say"),code=""
@@ -294,7 +300,7 @@ footer span{margin-right:auto}
   document.getElementById("kod").addEventListener("submit",function(e){e.preventDefault();check(input.value)})
   document.getElementById("get-android").addEventListener("click",function(){ask({action:"download",code:code,phone:"android"}).catch(function(){})})
   document.getElementById("get-iphone").addEventListener("click",function(){ask({action:"download",code:code,phone:"iphone"}).catch(function(){})})
-  var k=new URLSearchParams(location.search).get("kod");if(k){input.value=k;check(k,true)}
+  var k=new URLSearchParams(location.search).get("kod");if(k){input.value=k;check(k,!navigator.standalone)}
 })()</script>
 </body>
 </html>
