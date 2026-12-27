@@ -293,7 +293,7 @@ if(navigator.standalone)document.documentElement.classList.add("icon")
     ask({action:"check",code:c}).then(function(r){
       // Приложение само показывает каждому телефону его шаги: лишняя страница не нужна.
       if(r.ok&&!navigator.standalone){location.replace(app+"?kod="+show(c));return}
-      if(!r.ok){say.textContent=r.why==="full"?"Входы по этому приглашению закончились. Напишите тому, кто его прислал, и попробуйте снова.":"Такой код не подошёл. Проверьте его или попросите новый.";return}
+      if(!r.ok){say.textContent=r.why==="over"?"Срок этого приглашения закончился. Напишите тому, кто его прислал.":"Такой код не подошёл. Проверьте его или попросите новый.";return}
       code=c;input.value=show(c);document.getElementById("get-iphone").href=app+"?kod="+show(c)
       say.innerHTML="Код принят. Установите приложение по шагам ниже. Если оно спросит код, введите <b>"+show(c)+"</b>."
       root.classList.add("tester")
